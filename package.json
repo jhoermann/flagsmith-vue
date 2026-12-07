@@ -58,7 +58,7 @@
         "ts-node": "10.9.2",
         "typescript": "6.0.3",
         "typescript-eslint": "8.74.0",
-        "vue": "3.5.46"
+        "vue": "3.5.47"
     },
     "peerDependencies": {
         "@flagsmith/flagsmith": "^11 || ^12",
