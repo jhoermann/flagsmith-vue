@@ -52,7 +52,7 @@
         "jest": "30.5.2",
         "jest-environment-jsdom": "30.5.2",
         "lint-staged": "17.6.3",
-        "prettier": "3.10.1",
+        "prettier": "3.10.2",
         "terser": "5.51.4",
         "ts-jest": "29.4.15",
         "ts-node": "10.9.2",
